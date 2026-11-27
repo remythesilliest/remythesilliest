@@ -1,5 +1,7 @@
    <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/e8446e78-b73b-46ce-aee2-dae5fd993303" />
-
+   sunny , omori , pomni , mk fkin
+   astro  , wax (nonshare) , swk & dessa (nonshare) yume
+   fkin dnbles dni
 
 
 
