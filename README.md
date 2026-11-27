@@ -1,17 +1,10 @@
+  <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/e8446e78-b73b-46ce-aee2-dae5fd993303" />
 
 
-rmking this and links. dw fandom iwec always, still getting used to the fandom but i wouldnt consider myself in it, you'll most likey see me in the aea by dr more than spawn or lego area
-⠀⠀
 
-  ⠀⠀⠀⠀- c+h freely,even when my name doesent say it! but dont cover much
 
-  ⠀⠀⠀⠀- UNLESS FREIND PLEASE COVER BLEHHH esp when upset ok thank yew
- 
-  ⠀⠀⠀⠀- unless if my name saids something like "dniuf,dniuid" or "dni", please int!
 
-  ⠀⠀⠀⠀- whenever i go afk, i take FORVER coming back i apologise i take long doing anything :/
-  
-  ⠀⠀⠀⠀- if my name saids, "offtab,semi-offtab" or "w2i", im not fully paying attention to ponytown
+
 
 
  
