@@ -4,7 +4,7 @@
      
 ㅤㅤㅤㅤㅤastro  , wax (nonshare) , swk & dessa (nonshare) yume
      
-ㅤㅤㅤㅤㅤfkin dnbles dni
+ㅤㅤㅤㅤㅤfkin dnbles dni  ,  dw fndm iwc
 ⠀⠀
 
 
