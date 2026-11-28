@@ -1,6 +1,6 @@
    <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/e8446e78-b73b-46ce-aee2-dae5fd993303" />
    
-ㅤㅤㅤㅤㅤsunny , omori , pomni , mk fkin
+ㅤㅤㅤㅤㅤsunny , omori , pomni , &  mk fkin
      
 ㅤㅤㅤㅤㅤastro  , wax (nonshare) , swk & dessa (nonshare) yume
      
